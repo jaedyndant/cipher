@@ -11,13 +11,13 @@ export default function DataPanel({ activeView, arrangement }) {
       {/* Three.js canvas area */}
       <div className="flex-1 min-h-0">
         <Canvas
-          camera={{ position: [0, 0, 12], fov: 50 }}
+          camera={{ position: [0, 0, 10], fov: 55 }}
           dpr={[1, 2]}
           style={{ background: 'transparent' }}
           gl={{ alpha: true, antialias: true }}
         >
           <Suspense fallback={null}>
-            <ParticleField arrangement={arrangement} count={1200} />
+            <ParticleField arrangement={arrangement} count={1500} />
           </Suspense>
         </Canvas>
       </div>
